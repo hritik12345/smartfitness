@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Smart Fitness</string>
+    <string name="status_bluetooth_not_supported">Status: Bluetooth not supported</string>
+    <string name="status_ready_to_connect">Status: Ready to connect</string>
+    <string name="status_bluetooth_off">Status: Bluetooth Off</string>
+    <string name="accel_x">X: %.2f</string>
+    <string name="accel_y">Y: %.2f</string>
+    <string name="accel_z">Z: %.2f</string>
+    <string name="gyro_x">X: %.2f</string>
+    <string name="gyro_y">Y: %.2f</string>
+    <string name="gyro_z">Z: %.2f</string>
+    <string name="status_scanning">Status: Scanning&#8230;</string>
+    <string name="toast_scanning">Scanning for wearable devices&#8230;</string>
+    <string name="toast_enable_bluetooth">Please enable Bluetooth</string>
+</resources>
